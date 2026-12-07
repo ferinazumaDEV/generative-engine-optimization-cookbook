@@ -56,6 +56,28 @@ Every figure in a release is reproducible offline from the tag it belongs to.
   `Perplexity-User`, `DuckAssistBot`, and current documentation for `Bytespider`)
   is a dataset decision — 0.2.0 with `schema_version` 3, `reproduce.sh` re-run,
   dataset rebuilt — and is deliberately not done in a note.
+- `04-technical/ai-crawler-access`: dated note (2026-12-07), recorded in this
+  changelog only; the recipe README, its fixtures, its numbers and the 8-token
+  roster are untouched. Two changes in Google's crawling documentation postdate
+  the recipe's 2026-09-23 notes. Google-Extended now has a standalone page (stamp "Last updated
+  2026-11-24 UTC") which says that Google "doesn't run a separate
+  "Google-Extended web crawler"", that grounding in generative AI features on
+  Google Search is managed with "the Search generative AI control in Google
+  Search Console", and that "Google intends to support the shared
+  machine-readable training preference signal (with user-agent:
+  __usage_ai-training) in early 2027"
+  ([Source](https://developers.google.com/crawling/docs/google-extended), read
+  2026-12-07). That is a statement of intent with no more precise date; the
+  page does not say how the signal will interact with an existing
+  Google-Extended rule. Separately, Google's crawling changelog entry of
+  December 2 says its robots.txt interpretation page was corrected ("The update
+  adds 429 alongside 5xx errors") and that "Google's crawler behavior hasn't
+  changed; we're correcting documentation inaccuracies so the page matches
+  actual crawler behavior and RFC 9309"
+  ([Source](https://developers.google.com/crawling/docs/changelog), read
+  2026-12-07). It describes Google's crawlers only; the robots.txt
+  interpretation page itself was not re-opened for this note, and the recipe
+  measures neither behaviour.
 
 ## [0.1.4] — 2026-09-22
 
